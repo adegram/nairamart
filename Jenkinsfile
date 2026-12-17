@@ -11,7 +11,6 @@ pipeline {
         ))
     }
 
-    
     environment {
         APP_NAME          = 'nairamart'
         DOCKER_REGISTRY   = 'docker.io'
